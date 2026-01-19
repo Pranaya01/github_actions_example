@@ -1,0 +1,10 @@
+name: hello world #workflow name
+on: [push] #Event trigger
+jobs: #Job definition
+  greet: #Job ID
+    runs-on: ubuntu-latest #Runner specification
+    steps: #Steps in the job
+      - name: Hello World Step #Step name
+        run: echo "Hello, World!" #Command to execute
+
+
